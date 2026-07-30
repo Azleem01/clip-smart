@@ -1,0 +1,21 @@
+pynput
+pywin32
+
+# Primary OCR backend: the built-in Windows engine. Small, fast, no model.
+winrt-runtime
+winrt-Windows.Media.Ocr
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Storage.Streams
+winrt-Windows.Foundation
+
+# Fallback OCR backend, used only when Windows has no engine for your
+# languages. Pulls in PyTorch (hundreds of MB) — drop this line if the Windows
+# engine covers you and you want a lean install.
+easyocr
+
+Pillow
+openai
+qasync
+PySide6
+psutil
+numpy
